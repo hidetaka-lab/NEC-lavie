@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEC LAVIE をマウスなしで操作する方法</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      line-height: 1.8;
+      background: #f0f4fa;
+      color: #1a1a2e;
+    }
+    header {
+      background: linear-gradient(135deg, #1b4f9c, #2e80d8);
+      color: #fff;
+      padding: 36px 40px 28px;
+      border-radius: 0 0 18px 18px;
+    }
+    header h1 { font-size: 1.7rem; margin-bottom: 6px; }
+    header p  { font-size: 0.95rem; opacity: 0.88; }
+    .container {
+      max-width: 980px;
+      margin: 36px auto;
+      padding: 0 20px 60px;
+    }
+    section {
+      background: #fff;
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 3px 14px rgba(0,0,0,0.07);
+    }
+    h2 {
+      font-size: 1.2rem;
+      color: #1b4f9c;
+      border-left: 5px solid #2e80d8;
+      padding-left: 12px;
+      margin-bottom: 18px;
+    }
+    p { margin-bottom: 14px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 0;
+      font-size: 0.93rem;
+    }
+    th, td {
+      border: 1px solid #d0ddef;
+      padding: 10px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #eef4ff;
+      color: #1b4f9c;
+      font-weight: 700;
+    }
+    tr:nth-child(even) td { background: #f8fbff; }
+    ul, ol {
+      padding-left: 22px;
+      margin-top: 8px;
+    }
+    li { margin-bottom: 8px; }
+    code {
+      background: #e8f0fe;
+      color: #1a3a7c;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.9em;
+    }
+    .badge {
+      display: inline-block;
+      background: #2e80d8;
+      color: #fff;
+      font-size: 0.78rem;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .note {
+      background: #fff8e6;
+      border-left: 4px solid #f0b429;
+      padding: 14px 16px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 18px;
+      font-size: 0.93rem;
+    }
+    .note strong { color: #b87a00; }
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #888;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🖥️ NEC LAVIE をマウスなしで操作する方法</h1>
+  <p>タッチパッド・キーボード・音声操作を活用してスマートに操作しましょう</p>
+</header>
+
+<div class="container">
+
+  <!-- 1. タッチパッド -->
+  <section>
+    <h2><span class="badge">1</span>タッチパッド（NXパッド）の使い方</h2>
+    <p>LAVIE のノートPCには <strong>NXパッド</strong> が内蔵されており、マウスの代わりとして多彩なジェスチャー操作ができます。</p>
+    <table>
+      <thead>
+        <tr><th>操作</th><th>NXパッドでの方法</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>カーソル移動</td><td>1本指でなぞる</td></tr>
+        <tr><td>クリック</td><td>パッド左下を押す</td></tr>
+        <tr><td>右クリック</td><td>パッド右下を押す、または2本指でタップ</td></tr>
+        <tr><td>ダブルクリック</td><td>すばやく2回タップする</td></tr>
+        <tr><td>スクロール</td><td>2本指で上下になぞる</td></tr>
+        <tr><td>拡大・縮小</td><td>2本指でピンチ操作</td></tr>
+        <tr><td>全ウィンドウ表示</td><td>3本指で上にスワイプ</td></tr>
+        <tr><td>デスクトップ表示</td><td>3本指で下にスワイプ</td></tr>
+        <tr><td>アプリ切り替え</td><td>3本指で左右にスワイプ</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 2. キーボードショートカット -->
+  <section>
+    <h2><span class="badge">2</span>キーボードショートカット</h2>
+    <p>キーボードだけで画面移動・選択・アプリ切り替えなどの基本操作がすべて行えます。</p>
+    <ul>
+      <li><code>Tab</code> / <code>Shift + Tab</code>：フォーカスを前後に移動する</li>
+      <li><code>Enter</code>：選択・決定する</li>
+      <li><code>Space</code>：チェック切り替え・スクロール</li>
+      <li><code>矢印キー</code>：メニューやリスト内を移動する</li>
+      <li><code>Alt + F4</code>：ウィンドウを閉じる</li>
+      <li><code>Alt + Tab</code>：開いているアプリを切り替える</li>
+      <li><code>Win + D</code>：デスクトップを表示する</li>
+      <li><code>Win + E</code>：エクスプローラーを開く</li>
+      <li><code>Win + 数字</code>：タスクバーのアプリを起動する</li>
+      <li><code>Ctrl + C</code> / <code>Ctrl + V</code>：コピー・貼り付け</li>
+      <li><code>F10</code> → <code>矢印キー</code>：メニューバーを操作する</li>
+    </ul>
+  </section>
+
+  <!-- 3. マウスキー -->
+  <section>
+    <h2><span class="badge">3</span>マウスキー機能（テンキーでポインタ操作）</h2>
+    <p>Windows のマウスキー機能を使うと、<strong>テンキー</strong>でマウスポインターを動かせます。</p>
+    <ol>
+      <li><code>Win</code> キーを押して「マウスキー」と検索する</li>
+      <li>「マウスキーを使ってポインターを移動する」をオンにする</li>
+      <li>テンキーの <code>2</code> <code>4</code> <code>6</code> <code>8</code> でポインタを移動する</li>
+      <li><code>5</code> でクリック、<code>0</code> でドラッグ開始、<code>.</code> でドラッグ終了</li>
+    </ol>
+  </section>
+
+  <!-- 4. 音声操作 -->
+  <section>
+    <h2><span class="badge">4</span>音声操作（Windows 音声認識）</h2>
+    <p>Windows の音声入力・音声認識を使って、文字入力や一部の操作を声で実行できます。</p>
+    <ul>
+      <li><code>Win + H</code>：音声入力を起動してテキストを入力する</li>
+      <li>設定の「音声認識」を有効にすると「クリック」「スクロール」「閉じる」などの操作も音声で実行できる</li>
+      <li>Cortana や音声アシスタントとの組み合わせも可能</li>
+    </ul>
+  </section>
+
+  <!-- 5. 補足 -->
+  <section>
+    <h2><span class="badge">5</span>機種別の補足情報</h2>
+    <p>LAVIE の機種によっては、タッチパッドの有効・無効を切り替えるキー操作が異なります。</p>
+    <table>
+      <thead>
+        <tr><th>機種系統</th><th>タッチパッド ON/OFF の操作例</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>多くのノート PC</td><td><code>Fn + F6</code></td></tr>
+        <tr><td>一部の機種</td><td><code>Fn + Space</code></td></tr>
+        <tr><td>LAVIE NEXTREME 等</td><td>スティック型ポインティングデバイス搭載（ホームポジションのまま操作可）</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>📌 ご注意：</strong>機種によって操作が異なる場合があります。お使いの機種の型番で NEC サポートページ（<code>support.nec-lavie.jp</code>）を検索するとより詳しいマニュアルが確認できます。
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>参考：NEC LAVIE サポート / Windows 公式ドキュメント</p>
+</footer>
+
+</body>
+</html>
